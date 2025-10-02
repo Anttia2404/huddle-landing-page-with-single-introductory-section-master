@@ -1,0 +1,137 @@
+:root {
+    --Purple-00: hsl(257, 40%, 49%);
+    --Magenta-400: hsl(300, 69%, 71%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: 7fr 5fr;
+    background-color: var(--Purple-00);
+    background-image: url(./images/bg-desktop.svg);
+    padding: 50px;
+}
+
+.main-img {
+    margin-top: 60px;
+}
+
+.main-img img{
+    max-width: 100%;
+}
+
+
+.logo img {
+    max-width: 160px;
+}
+
+.contai-right {
+    font-family: "Poppins", sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    margin-left: 35px;
+    position: relative;
+}
+
+h1 {
+    font-weight: 550;
+    font-size: 25px;
+    margin-top: 140px;
+    max-width: 300px;
+}
+
+p {
+    font-size: 11px;
+    opacity: 0.8;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+button {
+    margin-top: 20px;
+    max-width: 130px;
+    border-radius: 999px;
+    padding: 10px;
+    border: none;
+    color: var(--Purple-00);
+    font-weight: 600;
+    box-shadow: 0 5px 10px 5px rgba(0, 0, 0, 0.1);
+}
+
+button span {
+    opacity: 0.5;
+}
+
+button:hover {
+    background: var(--Magenta-400);
+    color: white;
+    cursor: pointer;
+}
+
+.icon {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    display: flex;
+    gap: 10px;
+}
+
+i {
+    color: white;
+    font-size: 30px;
+}
+
+i:hover {
+    color: var(--Magenta-400)
+}
+
+@media (max-width: 480px) {
+    body {
+        background-image: url(./images/bg-mobile.svg);
+    }
+    .container {
+        grid-template-columns: 1fr;
+        padding: 39px;
+    }
+
+    .contai-right {
+        text-align: center;
+        margin-left: 0  ;
+        align-items: center ;
+    }
+
+    h1 {
+        max-width: none;
+        margin-top: 20px;
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .icon {
+        position: static; 
+        margin-top: 50px;
+    }
+
+    button {
+        max-width: none;
+        width: 200px;
+    }
+}
